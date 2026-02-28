@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build
+frontend/dist/
+
+# Environment and secrets (nunca subir a GitHub)
+.env
+backend/.env
+*.env.local
+
+# Database (opcional: si no quieres versionar la BD local)
+backend/cmd/server/data/*.db
+
+# Logs
+*.log
+server.log
+server_err.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,79 @@
+{
+    "$schema": "https://design-tokens.org/schema.json",
+    "meta": {
+      "brand": "Pocha Stats",
+      "mode": "dark",
+      "source": "Dashboard dark style (cards, orange accent, green/red lines)"
+    },
+    "color": {
+      "background": {
+        "base": "#0f1115",
+        "muted": "#0d1014"        
+      },
+      "surface": {
+        "default": "#171a21",     
+        "elevated": "#1b2027"     
+      },
+      "text": {
+        "primary": "#e6e8eb",     
+        "secondary": "#b0b6be",   
+        "muted": "#8a9099",
+        "inverse": "#0f1115"
+      },
+      "border": {
+        "subtle": "#2a2f37",
+        "strong": "#363c46",
+        "focus": "#2b85ff"
+      },
+      "primary": {
+        "500": "#ff6a3d",         
+        "600": "#e45d34"
+      },
+      "positive": { "500": "#22c55e" }, 
+      "negative": { "500": "#ef4444" }, 
+      "info":     { "500": "#3b82f6" }, 
+      
+      "chart": {
+        "series1": "{color.positive.500}",
+        "series2": "{color.negative.500}",
+        "series3": "#a78bfa",
+        "grid": "#2a2f37",
+        "tooltipBg": "#0e1319",
+        "tooltipBorder": "#2a2f37"
+      }
+    },
+    "typography": {
+      "fontFamily": {
+        "sans": "Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans'",
+        "mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"
+      },
+      "sizes": {
+        "xs": "12px",
+        "sm": "13px",
+        "base": "14px",
+        "lg": "16px",
+        "xl": "20px",
+        "2xl": "24px",
+        "3xl": "28px"
+      },
+      "lineHeights": { "tight": "1.2", "normal": "1.5", "relaxed": "1.65" },
+      "weights": { "regular": "400", "medium": "500", "semibold": "600", "bold": "700" }
+    },
+    "spacing": { "0":"0px","1":"4px","2":"8px","3":"12px","4":"16px","5":"20px","6":"24px","8":"32px","10":"40px","12":"48px" },
+    "radii": { "sm":"8px","md":"12px","lg":"16px","xl":"20px","pill":"9999px" },
+    "shadows": {
+      "sm": "0 1px 2px rgba(0,0,0,0.5)",
+      "md": "0 6px 16px rgba(0,0,0,0.45)",
+      "lg": "0 10px 24px rgba(0,0,0,0.5)"
+    },
+    "motion": { "durations": { "fast":"120ms","normal":"200ms","slow":"320ms" }, "easings": { "standard":"cubic-bezier(0.2, 0, 0, 1)" } },
+    "components": {
+      "card":  { "radius":"{radii.lg}", "padding":"{spacing.6}", "shadow":"{shadows.md}" },
+      "button":{ "height":"40px","radius":"{radii.lg}","paddingX":"16px","gap":"8px" },
+      "input": { "height":"40px","radius":"{radii.lg}","paddingX":"12px","bg":"{color.surface.elevated}" },
+      "badge": { "radius":"{radii.pill}", "paddingX":"10px", "paddingY":"4px" },
+      "sidebar": { "bg":"{color.background.muted}" },
+      "table": { "rowHover":"#1c2027", "divider":"{color.border.subtle}" }
+    }
+  }
+  
